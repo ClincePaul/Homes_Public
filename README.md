@@ -117,7 +117,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     <th width="35%" align="left">🛡️&nbsp;Amala&nbsp;Medical&nbsp;Camps&nbsp;&nbsp;<img src="https://img.shields.io/badge/Outreach-0D9488?style=flat-square" alt="Outreach"/><br/><img src="https://placehold.co/600x10/transparent/transparent.png" width="400" height="1" alt=""/></th>
   </tr>
   <tr>
-    <td valign="middle">
+    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;">
       <p><b>Amala Super Speciality Centre</b></p>
       <p><small>⦿ Arthat</small></p>
       <p>
@@ -132,7 +132,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     </td>
   </tr>
   <tr>
-    <td valign="middle">
+    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;">
       <p><b>Amala Daycare Oncology Clinic</b></p>
      <p><small>⦿ Punkunnam</small></p>
       <p>
