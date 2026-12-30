@@ -1,0 +1,12 @@
+{
+  "ip": "192.168.1.161",
+  "port": "9898",
+  "appVersion": "2026010901",
+  "sendOtp": false,
+  "sendSms": false,
+  "smsOrgName": "AMAG",
+  "dataBaseName": "AMAGDBC01.dbo",
+  "isTestServer": true,
+  "linkedHospitalToDomain":"",
+  "linkedFromHospitalName":"Amala_General"
+}
