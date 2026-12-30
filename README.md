@@ -453,15 +453,15 @@ Flutter Developer | Mobile & Desktop Application Developer
 ### Copyright
 
 > [!CAUTION]
-> **Copyright © 2026 Clince Paul. All Rights Reserved.**
+> **Copyright © 2026 Jescon Technologies Pvt. Ltd. All Rights Reserved.**
 >
-> The original source code, application logic, architecture, and project-specific materials of HOMES are protected by copyright.
+> The original source code, application logic, architecture, and project-specific materials of HOMES are the intellectual property of Jescon Technologies Pvt. Ltd. and are protected under applicable copyright laws.
 >
-> This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes.
+> This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes only.
 >
-> **No permission is granted to reproduce, redistribute, modify, or commercially use the original source code without prior written permission from the copyright owner.**
+> **No permission is granted to reproduce, redistribute, modify, sublicense, or commercially use the original source code or proprietary project materials without prior written permission from Jescon Technologies Pvt. Ltd.**
 >
-> Third-party libraries, packages, and assets remain subject to their respective licenses.
+> Third-party libraries, packages, frameworks, and assets remain subject to their respective licenses.
 
 ---
 ---
