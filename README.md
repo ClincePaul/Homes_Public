@@ -119,7 +119,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
   <tr>
     <td valign="middle">
       <p><b style="font-size: 14px;">Amala Super Speciality Centre</b></p>
-      <p><sub>⦿ Arthat</sub></p>
+       <p><span style="font-size: 8px;">⦿ Arthat</span></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
         <a href="https://amalaims.org/hospital/other-external-center/amala-super-speciality-centre-arthat"><img src="https://img.shields.io/badge/Visit_Site_%E2%86%97-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit the Arthat site"/></a>
@@ -137,7 +137,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
   <tr>
     <td valign="middle">
       <p><b style="font-size: 14px;">Amala Daycare Oncology Clinic</b></p>
-      <p><sub>⦿ Punkunnam</sub></p>
+      <p><span style="font-size: 8px;">⦿ Punkunnam</span></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
         <a href="https://amalaims.org/hospital/other-external-center/amala-daycare-oncology-clinic-punkunnam"><img src="https://img.shields.io/badge/Visit_Site_%E2%86%97-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit the Punkunnam site"/></a>
@@ -150,7 +150,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
   <tr>
     <td valign="middle">
       <p><b style="font-size: 14px;">Amala Super Specialty Centre</b></p>
-     <p><span style="font-size: 10px;">⦿ Pattikad</span></p>
+     <p><span style="font-size: 8px;">⦿ Pattikad</span></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
         <a href="https://amalaims.org/hospital/other-external-center/amala-super-specialty-centre-pattikad"><img src="https://img.shields.io/badge/Visit_Site_%E2%86%97-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit the Pattikad site"/></a>
