@@ -117,8 +117,8 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     <th width="35%" align="left">🛡️&nbsp;Amala&nbsp;Medical&nbsp;Camps&nbsp;&nbsp;<img src="https://img.shields.io/badge/Outreach-0D9488?style=flat-square" alt="Outreach"/><br/><img src="https://placehold.co/600x10/transparent/transparent.png" width="400" height="1" alt=""/></th>
   </tr>
   <tr>
-    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;">
-      <p><b>Amala Super Speciality Centre</b></p>
+    <td valign="middle">
+      <p><b style="font-size: 14px;">Amala Super Speciality Centre</b></p>
       <p><small>⦿ Arthat</small></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
@@ -132,8 +132,11 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     </td>
   </tr>
   <tr>
-    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;">
-      <p><b>Amala Daycare Oncology Clinic</b></p>
+  <td colspan="2" height="12"></td>
+</tr>
+  <tr>
+    <td valign="middle">
+      <p><b style="font-size: 14px;">Amala Daycare Oncology Clinic</b></p>
      <p><small>⦿ Punkunnam</small></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
@@ -142,8 +145,11 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     </td>
   </tr>
   <tr>
-    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;">
-      <p><b>Amala Super Specialty Centre</b></p>
+  <td colspan="2" height="12"></td>
+</tr>
+  <tr>
+    <td valign="middle">
+      <p><b style="font-size: 14px;">Amala Super Specialty Centre</b></p>
      <p><small>⦿ Pattikad</small></p>
       <p>
         <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
