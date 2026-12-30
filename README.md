@@ -195,55 +195,137 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
   
 ## Key Features
 
-#### Patient Management
+### 1. Patient Management
 
-- Patient registration and information management.
-- Patient booking and appointment management.
-- Patient details and registration history.
-- Booking history and appointment tracking.
-- Patient identification and record management.
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Patient registration and information management.</li>
+        <li>Patient booking and appointment management.</li>
+        <li>Patient details and registration history.</li>
+        <li>Booking history and appointment tracking.</li>
+        <li>Patient identification and record management.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_1.png" width="49%" alt="Patient Management 1"/>
+      <img src="./screenshots/app_overview/port_2.png" width="49%" alt="Patient Management 2"/>
+    </td>
+  </tr>
+</table>
 
-#### Appointment & Token Management
+---
 
-- Appointment booking and scheduling.
-- Token generation and management.
-- Token availability tracking.
-- Token postponement management.
-- Appointment status and booking history.
+### 2. Appointment & Token Management
 
-#### OP & IP Billing Management
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Appointment booking and scheduling.</li>
+        <li>Token generation and management.</li>
+        <li>Token availability tracking.</li>
+        <li>Token postponement management.</li>
+        <li>Appointment status and booking history.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_3.png" width="49%" alt="Appointment Management 1"/>
+      <img src="./screenshots/app_overview/port_4.png" width="49%" alt="Appointment Management 2"/>
+    </td>
+  </tr>
+</table>
 
-- Outpatient (OP) billing operations.
-- Inpatient (IP) billing operations.
-- Patient billing and payment management.
-- Billing history and transaction tracking.
-- Due entry and outstanding payment management.
-- Due collection and payment reconciliation.
-- Refund-related billing workflows.
+---
 
-#### Report Management
+### 3. OP & IP Billing Management
 
-- Centralized report management.
-- Hospital operational reports.
-- Patient registration and booking reports.
-- OP/IP billing reports.
-- Financial and collection reports.
-- Organized reporting and data presentation.
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Outpatient (OP) billing operations.</li>
+        <li>Inpatient (IP) billing operations.</li>
+        <li>Patient billing and payment management.</li>
+        <li>Billing history and transaction tracking.</li>
+        <li>Due entry and outstanding payment management.</li>
+        <li>Due collection and payment reconciliation.</li>
+        <li>Refund-related billing workflows.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_5.png" width="49%" alt="OP IP Billing 1"/>
+      <img src="./screenshots/app_overview/port_6.png" width="49%" alt="OP IP Billing 2"/>
+    </td>
+  </tr>
+</table>
 
-#### Printing Management
+---
 
-- Patient label printing.
-- Patient card printing.
-- Billing document printing.
-- Integration with JasperReports printing technology.
-- Support for hospital-specific printing workflows.
+### 4. Report Management
 
-#### Additional Capabilities
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Centralized report management.</li>
+        <li>Hospital operational reports.</li>
+        <li>Patient registration and booking reports.</li>
+        <li>OP/IP billing reports.</li>
+        <li>Financial and collection reports.</li>
+        <li>Organized reporting and data presentation.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_1.png" width="49%" alt="Report Management 1"/>
+      <img src="./screenshots/app_overview/port_2.png" width="49%" alt="Report Management 2"/>
+    </td>
+  </tr>
+</table>
 
-- Multi-hospital operational support.
-- Desktop and mobile application support.
-- Structured navigation and reusable components.
-- Consistent application experience across supported devices.
+---
+
+### 5. Printing Management
+
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Patient label printing.</li>
+        <li>Patient card printing.</li>
+        <li>Billing document printing.</li>
+        <li>Integration with JasperReports printing technology.</li>
+        <li>Support for hospital-specific printing workflows.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_3.png" width="49%" alt="Printing Management 1"/>
+      <img src="./screenshots/app_overview/port_4.png" width="49%" alt="Printing Management 2"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 6. Additional Capabilities
+
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>Multi-hospital operational support.</li>
+        <li>Desktop and mobile application support.</li>
+        <li>Structured navigation and reusable components.</li>
+        <li>Consistent application experience across supported devices.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./screenshots/app_overview/port_5.png" width="49%" alt="Additional Capabilities 1"/>
+      <img src="./screenshots/app_overview/port_6.png" width="49%" alt="Additional Capabilities 2"/>
+    </td>
+  </tr>
+</table>
 ---
 &nbsp;
 ## Technology Stack
