@@ -7,8 +7,6 @@
   <img align="right" src="https://img.shields.io/badge/Development-Completed-00C853?style=flat" />
 </h2>
 
-<div align="center">
-
 > [!CAUTION]
 > **PUBLIC REPOSITORY NOTICE**
 >
@@ -19,8 +17,6 @@
 > Consequently, the application cannot be built or run directly
 > from this repository without the required configurations
 > and credentials.
-
-</div>
 
 <p align="center">
 &#x20; <strong>A Comprehensive Digital Healthcare Management Solution</strong>
