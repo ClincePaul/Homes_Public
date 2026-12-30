@@ -120,10 +120,14 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     <td valign="middle">
       <p><b style="font-size: 14px;">Amala Super Speciality Centre</b></p>
        <p><span style="font-size: 8px;">⦿ Arthat</span></p>
-      <p>
-        <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563" alt="Status: Live"/>
-        <a href="https://amalaims.org/hospital/other-external-center/amala-super-speciality-centre-arthat"><img src="https://img.shields.io/badge/Visit_Site_%E2%86%97-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit the Arthat site"/></a>
-      </p>
+     <p>
+  <img src="https://img.shields.io/badge/status-%E2%97%8F_Live-1A7F37?style=flat-square&labelColor=4B5563"
+       height="18" alt="Status: Live"/>
+  <a href="https://amalaims.org/hospital/other-external-center/amala-super-speciality-centre-arthat">
+    <img src="https://img.shields.io/badge/Visit_Site_%E2%86%97-0969DA?style=flat-square&logo=googlechrome&logoColor=white"
+         height="18" alt="Visit the Arthat site"/>
+  </a>
+</p>
     </td>
     <td rowspan="3" align="center" valign="middle">
       <h3>🏕️ Amala Medical Camps</h3>
