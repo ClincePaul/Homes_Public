@@ -193,9 +193,9 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 ---
 <div align="left">
   
-## Key Features
+### Key Features
 
-### 1. Patient Management
+#### 1. Patient Management
 
 <table>
   <tr>
@@ -217,7 +217,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 
 ---
 
-### 2. Appointment & Token Management
+#### 2. Appointment & Token Management
 
 <table>
   <tr>
@@ -239,7 +239,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 
 ---
 
-### 3. OP & IP Billing Management
+#### 3. OP & IP Billing Management
 
 <table>
   <tr>
@@ -263,7 +263,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 
 ---
 
-### 4. Report Management
+#### 4. Report Management
 
 <table>
   <tr>
@@ -286,7 +286,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 
 ---
 
-### 5. Printing Management
+#### 5. Printing Management
 
 <table>
   <tr>
@@ -308,7 +308,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 
 ---
 
-### 6. Additional Capabilities
+#### 6. Additional Capabilities
 
 <table>
   <tr>
@@ -328,9 +328,8 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 </table>
 
 ---
-&nbsp;
 
-## Technology Stack
+### Technology Stack
 
 | Technology       | Purpose                                    |
 | ---------------- | ------------------------------------------ |
