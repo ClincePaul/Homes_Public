@@ -81,14 +81,14 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     <tr>
       <td align="center"><br/><img src="./screenshots/logos/devamatha_logo_1.png" width="74" alt="Devamatha"/><br/><br/></td>
       <td><strong>Devamatha Hospital</strong><br/><sub>General &amp; Specialty Care</sub></td>
-      <td>⦿&nbsp;Thrissur,&nbsp;Kerala,&nbsp;India</td>
+      <td>⦿&nbsp;Ernakulam,&nbsp;Kerala,&nbsp;India</td>
       <td><img src="https://img.shields.io/badge/status-●%20Live-1A7F37?style=flat-square&labelColor=4B5563" height="20" alt="Status: Live"/></td>
       <td><a href="https://www.devamathahospital.org/"><img src="https://img.shields.io/badge/web-Visit%20Site%20↗-0969DA?style=flat-square&labelColor=4B5563" height="20" alt="Visit Site"/></a></td>
     </tr>
     <tr>
       <td align="center"><br/><img src="./screenshots/logos/mmt_logo.png" width="65" alt="MMT"/><br/><br/></td>
       <td><strong>MMT Hospital</strong><br/><sub>Medical Trust &amp; Diagnostics</sub></td>
-      <td>⦿&nbsp;Thrissur,&nbsp;Kerala,&nbsp;India</td>
+      <td>⦿&nbsp;Idukki,&nbsp;Kerala,&nbsp;India</td>
       <td><img src="https://img.shields.io/badge/status-●%20Live-1A7F37?style=flat-square&labelColor=4B5563" height="20" alt="Status: Live"/></td>
       <td><a href="https://www.mmthospital.com/"><img src="https://img.shields.io/badge/web-Visit%20Site%20↗-0969DA?style=flat-square&labelColor=4B5563" height="20" alt="Visit Site"/></a></td>
     </tr>
