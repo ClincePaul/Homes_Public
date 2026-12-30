@@ -68,9 +68,9 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 <p align="center">
   <img src="https://img.shields.io/badge/Hospitals-4-087E9E?style=flat-square" alt="4 hospitals" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Sub--Hospitals-2-6254C5?style=flat-square" alt="2 sub-hospitals" />
+  <img src="https://img.shields.io/badge/Sub--Hospitals-2-6254C5?style=flat-square" alt="3 sub-hospitals" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Camps-3-D97706?style=flat-square" alt="3 camps" />
+ <img src="https://img.shields.io/badge/Medical_Camps-Ongoing-D97706?style=flat-square" alt="Medical Camps Ongoing" />
   &nbsp;
   <img src="https://img.shields.io/badge/Status-All_Live-006400?style=flat-square" alt="All live" />
   &nbsp;
