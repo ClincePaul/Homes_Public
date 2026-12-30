@@ -7,12 +7,22 @@
   <img align="right" src="https://img.shields.io/badge/Development-Completed-00C853?style=flat" />
 </h2>
 
+
+---
+---
+
+
 > [!CAUTION]
 > **PUBLIC REPOSITORY NOTICE**
 >
 > API keys, credentials, Firebase configurations, and production settings have been removed for security reasons. The application cannot run directly without them.
 >
 > You are welcome to review the source code, explore the project architecture, and evaluate the implementation for portfolio and recruitment purposes.
+
+
+---
+---
+
 
 <p align="center">
 &#x20; <strong>A Comprehensive Digital Healthcare Management Solution</strong>
