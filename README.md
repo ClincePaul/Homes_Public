@@ -1,11 +1,11 @@
-<h1 align="left">
+<h2 align="left">
   HOMES
-  <a href="YOUR_LICENSE_FILE_URL">
+  <a href="https://github.com/ClincePaul/Homes_Public/blob/main/screenshots/LICENSE/LICENSE.txt">
     <img align="right" src="https://img.shields.io/badge/Copyright-Protected-red?style=flat" />
   </a>
   <img align="right" src="https://img.shields.io/badge/Status-Live-00C853?style=flat" />
   <img align="right" src="https://img.shields.io/badge/Development-Completed-00C853?style=flat" />
-</h1>
+</h2>
 
 <p align="center">
 &#x20; <strong>A Comprehensive Digital Healthcare Management Solution</strong>
