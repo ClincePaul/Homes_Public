@@ -142,7 +142,7 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     </td>
   </tr>
   <tr>
-    <td valign="middle">
+    <td valign="middle"style="padding-top: 12px; padding-bottom: 12px;>
       <p><b>Amala Super Specialty Centre</b></p>
      <p><small>⦿ Pattikad</small></p>
       <p>
