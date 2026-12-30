@@ -1,12 +1,3 @@
-<h2 align="left">
-  HOMES
-  <a href="https://github.com/ClincePaul/Homes_Public/blob/main/screenshots/LICENSE/LICENSE.txt">
-    <img align="right" src="https://img.shields.io/badge/Copyright-Protected-red?style=flat" />
-  </a>
-  <img align="right" src="https://img.shields.io/badge/Status-Live-00C853?style=flat" />
-  <img align="right" src="https://img.shields.io/badge/Development-Completed-00C853?style=flat" />
-</h2>
-
 
 ---
 ---
@@ -22,6 +13,16 @@
 
 ---
 ---
+
+
+<h2 align="left">
+  HOMES
+  <a href="https://github.com/ClincePaul/Homes_Public/blob/main/screenshots/LICENSE/LICENSE.txt">
+    <img align="right" src="https://img.shields.io/badge/Copyright-Protected-red?style=flat" />
+  </a>
+  <img align="right" src="https://img.shields.io/badge/Status-Live-00C853?style=flat" />
+  <img align="right" src="https://img.shields.io/badge/Development-Completed-00C853?style=flat" />
+</h2>
 
 
 <p align="center">
