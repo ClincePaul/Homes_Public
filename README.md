@@ -10,9 +10,9 @@
 > [!CAUTION]
 > **PUBLIC REPOSITORY NOTICE**
 >
-> Sensitive API keys, credentials, Firebase configuration files, and production-specific settings have been removed for security reasons.
+> API keys, credentials, Firebase configurations, and production settings have been removed for security reasons. The application cannot run directly without them.
 >
-> The application cannot be built or run directly without the required configurations and credentials.
+> You are welcome to review the source code, explore the project architecture, and evaluate the implementation for portfolio and recruitment purposes.
 
 <p align="center">
 &#x20; <strong>A Comprehensive Digital Healthcare Management Solution</strong>
