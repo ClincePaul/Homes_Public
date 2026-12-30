@@ -112,20 +112,10 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
 <p><small><i>Beyond the main Amala Hospital, HOMES is deployed across three sub-centres and supports medical camps and health surveys.</i></small></p>
 
 <table width="100%">
- <tr>
-  <th width="65%" align="left">
-    <small>🏥&nbsp;Amala&nbsp;Centre&nbsp;Network</small>&nbsp;&nbsp;
-    <img src="https://img.shields.io/badge/3_Centres-0969DA?style=flat-square" alt="3 Centres"/>
-    <br/>
-    <img src="https://placehold.co/600x10/transparent/transparent.png" width="600" height="1" alt=""/>
-  </th>
-  <th width="35%" align="left">
-    <small>🛡️&nbsp;Amala&nbsp;Medical&nbsp;Camps</small>&nbsp;&nbsp;
-    <img src="https://img.shields.io/badge/Outreach-0D9488?style=flat-square" alt="Outreach"/>
-    <br/>
-    <img src="https://placehold.co/600x10/transparent/transparent.png" width="400" height="1" alt=""/>
-  </th>
-</tr>
+<tr>
+    <th width="65%" align="left">🏥&nbsp;Amala&nbsp;Centre&nbsp;Network&nbsp;&nbsp;<img src="https://img.shields.io/badge/3_Centres-0969DA?style=flat-square" alt="3 Centres"/><br/><img src="https://placehold.co/600x10/transparent/transparent.png" width="600" height="1" alt=""/></th>
+    <th width="35%" align="left">🛡️&nbsp;Amala&nbsp;Medical&nbsp;Camps&nbsp;&nbsp;<img src="https://img.shields.io/badge/Outreach-0D9488?style=flat-square" alt="Outreach"/><br/><img src="https://placehold.co/600x10/transparent/transparent.png" width="400" height="1" alt=""/></th>
+  </tr>
   <tr>
     <td valign="middle">
       <p><b style="font-size: 14px;">Amala Super Speciality Centre</b></p>
