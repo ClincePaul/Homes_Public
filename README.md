@@ -326,8 +326,10 @@ HOMES is actively deployed across multiple healthcare facilities in Kerala, supp
     </td>
   </tr>
 </table>
+
 ---
 &nbsp;
+
 ## Technology Stack
 
 | Technology       | Purpose                                    |
