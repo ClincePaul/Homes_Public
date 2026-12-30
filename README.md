@@ -489,7 +489,6 @@ Its feature-oriented MVC organization helps maintain individual hospital workflo
 
 ---
 <div align="left">
-### Getting Started
 
 #### Prerequisites
 
