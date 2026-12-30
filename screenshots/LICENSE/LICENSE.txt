@@ -1,14 +1,13 @@
 
-Copyright (c) 2026 Clince Paul.
+Copyright © 2026 Jescon Technologies Pvt. Ltd.  
+All Rights Reserved.
 
-ALL RIGHTS RESERVED.
+The original source code, software implementation, documentation, and other project-specific materials contained in this repository are the intellectual property of Jescon Technologies Pvt. Ltd. and are protected under applicable copyright laws.
 
-The original source code and project-specific materials in this repository are protected by copyright.
+This repository is made publicly available solely for portfolio presentation, technical review, educational reference, and recruitment evaluation purposes.
 
-This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes only.
+No license or authorization is granted to copy, reproduce, modify, distribute, redistribute, sublicense, publish, or commercially exploit any original source code or proprietary project materials, in whole or in part, without prior written permission from Jescon Technologies Pvt. Ltd.
 
-No permission is granted to reproduce, redistribute, modify, sublicense, or commercially use the original source code without prior written permission from the copyright owner.
+Third-party libraries, frameworks, packages, tools, and assets included or referenced in this project remain the property of their respective owners and are governed by their applicable licenses and terms of use.
 
-Third-party libraries, packages, frameworks, and assets remain subject to their respective licenses.
-
-Unauthorized use of the original work is prohibited.
+Unauthorized use, reproduction, or distribution of the proprietary materials contained in this repository is strictly prohibited.
